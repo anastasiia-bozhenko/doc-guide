@@ -1,4 +1,5 @@
 const DOCUMENTS_DB = [
+  // === БАЗОВЫЕ СТРАНЫ ===
   {
     country: "Украина",
     code: "UA / UKR",
@@ -76,7 +77,8 @@ const DOCUMENTS_DB = [
     verifyLinks: [
       { title: "Проверка статуса CPF (Receita Federal)", url: "https://servicos.receita.fazenda.gov.br/Servicos/CPF/ConsultaSituacao/ConsultaPublica.asp" }
     ]
-  }
+  },
+
   // === ЕВРОПА ===
   {
     country: "Литва",
@@ -110,7 +112,7 @@ const DOCUMENTS_DB = [
     code: "EE / EST",
     region: "Европа",
     documents: ["ID-карта (Isikutunnistus)", "Паспорт", "Водительское удостоверение", "ВНЖ / e-Residency"],
-    notes: "Isikukood — 11 цифр (аналогично Литве: век/пол + ГГММДД). Номер ID-карты — 2 буквы и 7 цифр. Карты e-Residency не дают права на въезд и имеют пометку.",
+    notes: "Isikukood — 11 цифр (век/пол + ГГММДД). Номер ID-карты — 2 буквы и 7 цифр. Карты e-Residency не дают права на въезд и имеют специальную пометку.",
     specimenLinks: [
       { title: "PRADO (Эстония)", url: "https://www.consilium.europa.eu/prado/en/prado-documents/EST/index.html" }
     ],
