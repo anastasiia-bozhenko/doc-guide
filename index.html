@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocVerify Hub — Справочник образцов документов</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+  </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+  <!-- Шапка -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div>
+        <h1 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+          <span class="bg-indigo-600 text-white px-2.5 py-1 rounded-lg text-sm">ID</span>
+          DocVerify Hub
+        </h1>
+        <p class="text-xs text-slate-500 mt-0.5">Справочник образцов документов и официальных реестров проверки</p>
+      </div>
+      
+      <!-- Быстрые ссылки на глобальные базы -->
+      <div class="flex flex-wrap gap-2 text-xs">
+        <a href="https://www.consilium.europa.eu/prado/en/search-by-document-country.html" target="_blank" 
+           class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium transition">
+          База PRADO (ЕС) ↗
+        </a>
+        <a href="https://www.edisontd.net/" target="_blank" 
+           class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium transition">
+          База EdisonTD ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Панель поиска и фильтров -->
+  <main class="max-w-6xl mx-auto px-4 py-8">
+    <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-200 mb-8 flex flex-col md:flex-row gap-4">
+      <div class="flex-1">
+        <label class="block text-xs font-medium text-slate-500 mb-1">Поиск по стране или ISO-коду</label>
+        <input type="text" id="searchInput" placeholder="Например: Польша, UKR, Германия..." 
+               class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm">
+      </div>
+      
+      <div class="w-full md:w-56">
+        <label class="block text-xs font-medium text-slate-500 mb-1">Регион</label>
+        <select id="regionFilter" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm bg-white">
+          <option value="all">Все регионы</option>
+          <option value="Европа">Европа</option>
+          <option value="Азия">Азия</option>
+          <option value="Америка">Америка</option>
+        </select>
+      </div>
+
+      <div class="w-full md:w-64">
+        <label class="block text-xs font-medium text-slate-500 mb-1">Тип документа</label>
+        <select id="docFilter" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm bg-white">
+          <option value="all">Все документы</option>
+          <option value="Паспорт">Паспорт</option>
+          <option value="ID">ID-карта / Удостоверение</option>
+          <option value="Водительское">Водительское удостоверение</option>
+          <option value="ВНЖ">ВНЖ / Разрешение на пребывание</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Счетчик результатов -->
+    <div class="flex items-center justify-between mb-4">
+      <span id="resultsCount" class="text-sm text-slate-500 font-medium">Найдено стран: 0</span>
+    </div>
+
+    <!-- Сетка карточек стран -->
+    <div id="cardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Карточки подставятся через app.js -->
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
