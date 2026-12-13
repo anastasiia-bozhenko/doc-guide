@@ -60,7 +60,7 @@ const DOCUMENTS_DB = [
     documents: ["Удостоверение личности", "Паспорт", "Водительское удостоверение", "ВНЖ"],
     notes: "ИИН состоит из 12 цифр: первые 6 цифр — дата рождения (ГГММДД), 7-я цифра указывает на век рождения и пол.",
     specimenLinks: [
-      { title: "EdisonTD (База образцов)", url: "https://www.edisontd.net/" }
+      { title: "EdisonTD (База образцов)", url: "https://www.edisontd.nl/" }
     ],
     verifyLinks: [
       { title: "Проверка действительности документов (eGov)", url: "https://egov.kz/" }
