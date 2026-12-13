@@ -25,7 +25,8 @@ const DOCUMENTS_DB = [
       { title: "PRADO (Польша)", url: "https://www.consilium.europa.eu/prado/en/prado-documents/POL/index.html" }
     ],
     verifyLinks: [
-      { title: "Реестр аннулированных ID-карт", url: "https://www.gov.pl/web/gov/sprawdz-czy-dowod-osobisty-jest-uniewazniony" }
+      { title: "Реестр аннулированных ID-карт", url: "https://www.gov.pl/web/gov/sprawdz-czy-dowod-osobisty-jest-uniewazniony" },
+      { title: "Проверка водительского удостоверения (moj.gov.pl)", url: "https://moj.gov.pl/uslugi/engine/ng/index?xFormsAppName=UprawnieniaKierowcow&xFormsOrigin=EXTERNAL" }
     ]
   },
   {
